@@ -1,0 +1,130 @@
+[
+ {
+  "nome": "Mogi das Cruzes",
+  "ibge": 3530607,
+  "micro": "Mogi das Cruzes",
+  "lat": -23.52278,
+  "lon": -46.18833,
+  "alt": 759.0
+ },
+ {
+  "nome": "Biritiba Mirim",
+  "ibge": 3506607,
+  "micro": "Mogi das Cruzes",
+  "lat": -23.5725,
+  "lon": -46.03861,
+  "alt": 775.0
+ },
+ {
+  "nome": "Suzano",
+  "ibge": 3552502,
+  "micro": "Mogi das Cruzes",
+  "lat": -23.5425,
+  "lon": -46.31083,
+  "alt": 747.0
+ },
+ {
+  "nome": "Salesópolis",
+  "ibge": 3545001,
+  "micro": "Mogi das Cruzes",
+  "lat": -23.52909,
+  "lon": -45.84904,
+  "alt": 787.0
+ },
+ {
+  "nome": "Guararema",
+  "ibge": 3518305,
+  "micro": "Mogi das Cruzes",
+  "lat": -23.415,
+  "lon": -46.035,
+  "alt": 583.0
+ },
+ {
+  "nome": "Santa Isabel",
+  "ibge": 3546801,
+  "micro": "Guarulhos",
+  "lat": -23.31556,
+  "lon": -46.22139,
+  "alt": 658.0
+ },
+ {
+  "nome": "Ibiúna",
+  "ibge": 3519709,
+  "micro": "Piedade",
+  "lat": -23.65639,
+  "lon": -47.2225,
+  "alt": 868.0
+ },
+ {
+  "nome": "Piedade",
+  "ibge": 3537800,
+  "micro": "Piedade",
+  "lat": -23.71194,
+  "lon": -47.42778,
+  "alt": 795.0
+ },
+ {
+  "nome": "Cotia",
+  "ibge": 3513009,
+  "micro": "Itapecerica da Serra",
+  "lat": -23.60389,
+  "lon": -46.91917,
+  "alt": 801.0
+ },
+ {
+  "nome": "Vargem Grande Paulista",
+  "ibge": 3556453,
+  "micro": "Itapecerica da Serra",
+  "lat": -23.60333,
+  "lon": -47.02639,
+  "alt": 879.0
+ },
+ {
+  "nome": "São Roque",
+  "ibge": 3550605,
+  "micro": "Sorocaba",
+  "lat": -23.52917,
+  "lon": -47.13528,
+  "alt": 773.0
+ },
+ {
+  "nome": "Embu-Guaçu",
+  "ibge": 3515103,
+  "micro": "Itapecerica da Serra",
+  "lat": -23.83222,
+  "lon": -46.81139,
+  "alt": 766.0
+ },
+ {
+  "nome": "Itapecerica da Serra",
+  "ibge": 3522208,
+  "micro": "Itapecerica da Serra",
+  "lat": -23.71694,
+  "lon": -46.84917,
+  "alt": 901.0
+ },
+ {
+  "nome": "Juquitiba",
+  "ibge": 3526209,
+  "micro": "Itapecerica da Serra",
+  "lat": -23.93167,
+  "lon": -47.06833,
+  "alt": 691.0
+ },
+ {
+  "nome": "Arujá",
+  "ibge": 3503901,
+  "micro": "Guarulhos",
+  "lat": -23.39611,
+  "lon": -46.32083,
+  "alt": 788.0
+ },
+ {
+  "nome": "Mairiporã",
+  "ibge": 3528502,
+  "micro": "Franco da Rocha",
+  "lat": -23.31861,
+  "lon": -46.58667,
+  "alt": 752.0
+ }
+]
