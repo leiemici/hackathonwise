@@ -52,6 +52,16 @@ Não existe um único `data=` no contrato observado.
 
 Na coleta de 19/08/2026, 41 das 43 centrais tinham última data em 2026, uma em 2025 e uma em 2023. Logo, “preço mais recente” significa mais recente **por central**, não cotação nacional do dia.
 
+## O que o preço representa
+
+Segundo a [Norma Conab 30.305](https://www.gov.br/conab/pt-br/acesso-a-informacao/institucional/atos-normativos/normas-da-organizacao/operacoes/30-305_norma_captacao_divulgacao_dados_comercializacao_20_9_23.pdf), o preço diário do SISPRD é o **preço modal**: o preço mais frequente observado para o produto naquele entreposto e dia. A pesquisa deve ocorrer diariamente ou nos dias de maior movimento, preferencialmente em três períodos de pico, abrangendo mercado do produtor e boxes. Cada Ceasa revisa os dados contra série histórica, sazonalidade e margens de variação antes do envio.
+
+As unidades são normalizadas para R$/kg, R$/unidade ou R$/dúzia conforme o produto. Não é probabilidade, preço nacional, preço ao produtor nem média aritmética de todas as negociações.
+
+Ao consultar `MDXprecoProdutoUnico`, envie um único `paramprodutoUnico`. Com vários produtos selecionados, o cubo pode agregar produtos e unidades diferentes, e a semântica do valor resultante não foi documentada oficialmente.
+
+A norma prevê divulgação em até seis horas após o lançamento pela central e permite inserções retroativas. Portanto a data do registro e o momento de disponibilização podem diferir.
+
 ## Desempenho e carregamento
 
 Tempos observados no HAR:
@@ -68,3 +78,7 @@ O carregamento integral do painel levou cerca de 6,6 s na validação. Para inte
 ## Schema dinâmico
 
 `MDXprecoProduto` e `MDXprecoProdutoUnico` criam uma coluna por central. O consumidor deve ler `metadata[].colName` e mapear cada posição de `resultset`; não deve codificar previamente 43 colunas fixas.
+
+## Proveniência
+
+Os dados são coletados pelas áreas técnico-operacionais das próprias Ceasas, corresponsáveis por integridade e fidedignidade. A Conab executa controles de admissibilidade e consistência, incluindo formato, duplicidade, códigos inválidos e valores destoantes frente à série e sazonalidade. Isso oferece governança oficial, mas não elimina atraso, ausência ou diferenças metodológicas locais.

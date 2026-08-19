@@ -69,3 +69,14 @@ Parâmetros MDX relevantes:
 - Combinação existente no catálogo não garante linha no período solicitado.
 - Uma requisição observada demorou 10,1 s; não usar timeout agressivo.
 - Resposta: `{metadata, resultset, queryInfo}`; no HAR o JSON está representado em base64.
+
+## Proveniência e significado estatístico
+
+A [página institucional de Preços Agropecuários da Conab](https://www.gov.br/conab/pt-br/atuacao/informacoes-agropecuarias/precos-agropecuarios/precos-agropecuarios) informa que a pesquisa é realizada sistematicamente há mais de 30 anos, com séries em todas as UFs e localidades, níveis de comercialização e produtos definidos por políticas públicas ou demandas técnicas.
+
+O contrato observado nomeia a medida como `Preço Médio KG`, mas o HAR e a página institucional não especificam fórmula, ponderador, tamanho amostral ou intervalo de confiança. Assim:
+
+- trate o valor como agregado oficial publicado pela Conab para o recorte selecionado;
+- não o rotule como média simples ou ponderada sem obter a norma metodológica específica;
+- não interprete como probabilidade, previsão, preço garantido ou cobertura censitária de todas as negociações;
+- preserve produto, classificação, nível, unidade, localidade e período junto ao valor.

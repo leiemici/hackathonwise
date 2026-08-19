@@ -6,6 +6,7 @@ Documentação técnica dos contratos HTTP usados pelos painéis públicos de pr
 - [Conab — Preço Agropecuário (SIAGRO)](docs/apis/conab-siagro.md)
 - [Conab — Preços Diários no Atacado (PROHORT)](docs/apis/conab-prohort.md)
 - [Ceagesp — Cotações da Capital](docs/apis/ceagesp-cotacoes.md)
+- [Qualidade, proveniência e interpretação dos números](docs/data-quality.md)
 - [Catálogo completo validado no portal da Conab](data/conab-options.json)
 - [Catálogo de produtos e centrais PROHORT](data/prohort-options.json)
 

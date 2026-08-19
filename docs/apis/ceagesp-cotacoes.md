@@ -6,6 +6,8 @@ Preços de venda no atacado do Entreposto da Capital (ETSP), pesquisados junto a
 
 Cada linha possui produto, classificação, unidade/peso, preço menor, preço comum (mais praticado), preço maior e fator de quilo.
 
+A [página oficial da Ceagesp](https://ceagesp.gov.br/cotacoes/) informa que os valores representam preços de venda no atacado em transações dos permissionários com estabelecimentos compradores. A pesquisa utiliza quantidades recebidas e preços fornecidos pelos comerciantes participantes. Não representa preço pago ao produtor.
+
 ## Contrato HTTP
 
 ```http
@@ -58,6 +60,14 @@ Produto | Classificação | Uni/Peso | Menor | Comum | Maior | Quilo
 ```
 
 Preços usam vírgula decimal e devem ser convertidos com locale `pt-BR`. O cabeçalho da tabela repete a categoria e a data solicitadas.
+
+Interpretação:
+
+- `Menor`: limite inferior observado na pesquisa.
+- `Comum`: valor mais praticado; é uma medida de moda, não média aritmética.
+- `Maior`: limite superior observado.
+- A descrição institucional também chama o resultado divulgado de média calculada com base em quantidades recebidas e preços informados. Como a fórmula detalhada não está exposta no contrato HTTP, não reconstruir uma “média oficial” usando apenas `Menor`, `Comum` e `Maior`.
+- Nenhum campo representa probabilidade, previsão ou preço garantido de uma negociação futura.
 
 Quando não há dados, a resposta mantém a página de consulta e não inclui a tabela de resultados. Validação recomendada:
 
