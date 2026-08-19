@@ -12,6 +12,8 @@ Este repositório documenta três contratos HTTP diferentes. Eles não devem ser
 
 Consulte também [Qualidade, proveniência e interpretação](data-quality.md) antes de comparar ou agregar valores entre fontes.
 
+A camada de clima e risco — geada, seca, chuva intensa — está em [Fontes de clima e risco climático](meteorologia/fontes-clima-risco.md), com a mesma classificação de abertura aplicada aqui. As validações que ainda justificam tráfego controlado estão no [Plano pós-HAR](meteorologia/plano-har.md).
+
 ## A ponte necessária
 
 Os dois painéis Conab são públicos para uso humano, mas o endpoint CDA não é uma API anônima aberta: uma chamada isolada a `doQuery` responde `401`. É necessário criar previamente uma sessão válida carregando o recurso Pentaho correspondente e reutilizar os cookies. Essa ponte de sessão é parte obrigatória de qualquer coletor.

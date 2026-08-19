@@ -52,3 +52,16 @@ A [Conab](https://www.gov.br/conab/pt-br/atuacao/informacoes-agropecuarias/preco
 5. Registrar fonte, endpoint lógico, parâmetros e instante da extração.
 6. Exibir aviso de defasagem quando a última data estiver fora do limite definido pelo negócio.
 7. Não usar esses valores isoladamente como recomendação financeira, previsão ou probabilidade.
+
+## Clima: observado, previsto, alerta e percentual
+
+Os quatro conceitos também não podem ser misturados:
+
+- **Observado**: leitura de estação, radar ou satélite, sujeita a distância, sensor, horário e falhas.
+- **Previsto/modelado**: saída de modelo com rodada e validade; não é observação futura garantida.
+- **Alerta**: categoria operacional de severidade, período e área; ausência de alerta não prova ausência de risco.
+- **Climatologia**: estatística histórica usada como referência, não previsão do próximo evento.
+
+Percentual dentro de um aviso pode ser a faixa da variável — por exemplo, umidade relativa — e não probabilidade nem confiança. Cor de mapa é classe de escala. Ícone/categoria de previsão não deve ser convertido em chance percentual sem um campo e metodologia explícitos.
+
+Para comparar confiabilidade, avalie separadamente autoridade/proveniência, cobertura espacial e temporal, atualização, completude, metodologia, estabilidade do contrato e licença. Não produza um “score percentual de confiança” sem modelo validado.
