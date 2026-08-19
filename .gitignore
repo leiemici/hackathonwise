@@ -4,7 +4,7 @@ har/*.har
 __pycache__/
 *.pyc
 
-# Estado local do orquestrador e pacote de transferencia entre maquinas.
+# Estado local de ferramentas e pacote de transferencia entre maquinas.
 # O .zip de triagem embala os HAR brutos - nunca versionar.
 .neocortex/
 *.zip

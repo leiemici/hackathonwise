@@ -120,4 +120,4 @@ Os GIFs CPTEC incluem saídas de modelo e mínimas observadas. Servem para confe
 | INMET avisos e CPTEC GIF | redundantes com documentação existente; úteis como confirmação |
 | assets, páginas editoriais e tráfego privado | não razoável para integração e excluído do derivado |
 
-As validações restantes estão em [`plano-har.md`](plano-har.md). O contrato Agritempo detalhado e os testes de acesso isolado pertencem à story P1.02.
+As validações restantes estão em [`plano-har.md`](plano-har.md). O próximo passo é detalhar o contrato Agritempo e testar o acesso isolado sem reutilizar credencial capturada.

@@ -6,7 +6,7 @@
 
 O repositório leva toda a documentação, os catálogos sanitizados em `data/` e o utilitário de auditoria. **Não leva os HARs** — `har/*.har` está ignorado de propósito, porque HAR bruto contém cookie de sessão, cabeçalho de autenticação e telemetria de terceiros.
 
-Também ficam de fora `.neocortex/` (estado local do orquestrador) e qualquer `.zip`.
+Também ficam de fora `.neocortex/` (estado local de ferramenta) e qualquer `.zip`.
 
 Então, quando uma máquina realmente precisar reproduzir a auditoria, transfira por fora do Git apenas os HARs locais necessários — inclusive `todos.har`, `testes.har` e `diversas.har` — e qualquer anotação que ainda não virou documento. O nome de uma captura não é contrato; o inventário publicável e sanitizado está na [`auditoria-hars-novos.md`](meteorologia/auditoria-hars-novos.md).
 
@@ -69,9 +69,9 @@ Regra de classificação que vale em todo documento novo:
   carregamento, granularidade, unidade, frequência de atualização e a diferença
   entre preço diário, modal, médio, mínimo e máximo.
 
-Próximo passo sugerido: executar P1.02, documentando e testando o acesso Agritempo
-isoladamente, sem reutilizar credencial do HAR; validar termos, legenda, unidade,
-semântica de data e estabilidade antes de qualquer integração persistente.
+Próximo passo sugerido: documentar e testar o acesso Agritempo isoladamente, sem
+reutilizar credencial do HAR; validar termos, legenda, unidade, semântica de data e
+estabilidade antes de qualquer integração persistente.
 ```
 
 ## Portão de validação
