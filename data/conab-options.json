@@ -1,0 +1,1300 @@
+{
+  "products": [
+    "ABACAXI",
+    "ACAI",
+    "ACEROLA",
+    "ACUCAR",
+    "ALGODAO EM CAROCO",
+    "ALGODAO EM PLUMA",
+    "ALHO",
+    "AMENDOA DE ANDIROBA",
+    "AMENDOA DE BARU",
+    "AMENDOIM",
+    "ARROZ",
+    "AVEIA",
+    "AZEITE DE BABACU",
+    "AZEITE DE MACAUBA",
+    "BANANA",
+    "BARU",
+    "BATATA",
+    "BATATA-DOCE",
+    "BOI",
+    "BORRACHA",
+    "BORRACHA NATURAL",
+    "BURITI",
+    "CACAU CULTIVADO",
+    "CACAU EXTRATIVO",
+    "CAFE",
+    "CANA DE ACUCAR",
+    "CANOLA",
+    "CARA",
+    "CARNE BOVINA",
+    "CARNE CAPRINA",
+    "CARNE DE FRANGO",
+    "CARNE OVINA",
+    "CARNE SUINA",
+    "CAROCO DE ALGODAO",
+    "CASTANHA DE BABACU",
+    "CASTANHA DE CAJU",
+    "CASTANHA DO BRASIL",
+    "CASULO DE SEDA",
+    "CEBOLA",
+    "CEVADA",
+    "COCO",
+    "COCO DE BABACU",
+    "ERVA MATE",
+    "EXTRATO DE TOMATE",
+    "FARELO DE SOJA",
+    "FARINHA DE MANDIOCA",
+    "FARINHA DE TRIGO",
+    "FAVA",
+    "FECULA DE MANDIOCA",
+    "FEIJAO",
+    "FLOCOS DE MILHO",
+    "FRANGO",
+    "FUBA DE MILHO",
+    "GIRASSOL",
+    "GOIABA",
+    "GUARANA",
+    "INHAME",
+    "JUCARA",
+    "JUTA",
+    "LARANJA",
+    "LATEX",
+    "LEITE DE CABRA",
+    "LEITE DE VACA",
+    "LICURI",
+    "MACA",
+    "MACARRAO",
+    "MACAUBA",
+    "MAMAO",
+    "MAMONA EM BAGA",
+    "MANGA",
+    "MANGABA",
+    "MANTEIGA",
+    "MARACUJA",
+    "MEL DE ABELHA",
+    "MILHO",
+    "MURUMURU",
+    "OLEO DE BABACU",
+    "OLEO DE COPAIBA",
+    "OLEO DE MURUMURU",
+    "OLEO DE PEQUI",
+    "OLEO DE SOJA",
+    "OVOS DE GALINHA",
+    "PAO",
+    "PEQUI",
+    "PIACAVA",
+    "PIMENTA DO REINO",
+    "PIMENTAO",
+    "PINHAO",
+    "PIRARUCU",
+    "PO CERIFERO DE CARNAUBA",
+    "POLPA DE ACAI",
+    "POLPA DE BURITI",
+    "POLVILHO",
+    "RAIZ DE MANDIOCA",
+    "SAL",
+    "SISAL",
+    "SOJA",
+    "SORGO GRANIFERO",
+    "SUCO",
+    "SUINO",
+    "TANGERINA",
+    "TOMATE",
+    "TRIGO",
+    "TRITICALE",
+    "UMBU",
+    "UVA"
+  ],
+  "combinations": [
+    {
+      "product": "ABACAXI",
+      "level": "PREÇO RECEBIDO P/ PRODUTOR",
+      "classifications": [
+        "HAVAÍ",
+        "IMPERIAL",
+        "PÉROLA",
+        "TERRA DE AREIA"
+      ]
+    },
+    {
+      "product": "ABACAXI",
+      "level": "VAREJO",
+      "classifications": [
+        "PÉROLA"
+      ]
+    },
+    {
+      "product": "ACAI",
+      "level": "PREÇO RECEBIDO P/ PRODUTOR",
+      "classifications": [
+        "FRUTO"
+      ]
+    },
+    {
+      "product": "ACEROLA",
+      "level": "PREÇO RECEBIDO P/ PRODUTOR",
+      "classifications": [
+        "NÃO INFORMADO"
+      ]
+    },
+    {
+      "product": "ACUCAR",
+      "level": "ATACADO",
+      "classifications": [
+        "CRISTAL",
+        "REFINADO"
+      ]
+    },
+    {
+      "product": "ACUCAR",
+      "level": "VAREJO",
+      "classifications": [
+        "CRISTAL",
+        "REFINADO"
+      ]
+    },
+    {
+      "product": "ALGODAO EM CAROCO",
+      "level": "PREÇO RECEBIDO P/ PRODUTOR",
+      "classifications": [
+        "TIPO BÁSICO - SLM 41-4 BRANCO"
+      ]
+    },
+    {
+      "product": "ALGODAO EM PLUMA",
+      "level": "PREÇO RECEBIDO P/ PRODUTOR",
+      "classifications": [
+        "TIPO BÁSICO - SLM 41-4 BRANCO"
+      ]
+    },
+    {
+      "product": "ALHO",
+      "level": "ATACADO",
+      "classifications": [
+        "NACIONAL"
+      ]
+    },
+    {
+      "product": "ALHO",
+      "level": "PREÇO RECEBIDO P/ PRODUTOR",
+      "classifications": [
+        "COMUM",
+        "NOBRE",
+        "NOBRE 4 EXTRA ROXO",
+        "NOBRE 5 EXTRA ROXO",
+        "NOBRE 6 EXTRA ROXO",
+        "NOBRE 7 COMERCIAL ROXO"
+      ]
+    },
+    {
+      "product": "AMENDOA DE ANDIROBA",
+      "level": "PREÇO RECEBIDO P/ PRODUTOR",
+      "classifications": [
+        "NÃO INFORMADO"
+      ]
+    },
+    {
+      "product": "AMENDOA DE BARU",
+      "level": "PREÇO RECEBIDO P/ PRODUTOR",
+      "classifications": [
+        "NÃO INFORMADO"
+      ]
+    },
+    {
+      "product": "AMENDOIM",
+      "level": "ATACADO",
+      "classifications": [
+        "DESCASCADO"
+      ]
+    },
+    {
+      "product": "AMENDOIM",
+      "level": "PREÇO RECEBIDO P/ PRODUTOR",
+      "classifications": [
+        "EM CASCA"
+      ]
+    },
+    {
+      "product": "ARROZ",
+      "level": "ATACADO",
+      "classifications": [
+        "LONGO FINO TIPO 1 BENEFICIADO",
+        "LONGO FINO TIPO 1 PARBOILIZADO",
+        "LONGO FINO TIPO 2 BENEFICIADO",
+        "PARBOILIZADO LONGO FINO 1 BENEFICIADO (A)"
+      ]
+    },
+    {
+      "product": "ARROZ",
+      "level": "PREÇO RECEBIDO P/ PRODUTOR",
+      "classifications": [
+        "LONGO FINO EM CASCA",
+        "LONGO FINO ORGÂNICO(A) TIPO 1 EM CASCA",
+        "LONGO FINO TIPO 1 58/10 EM CASCA",
+        "VERMELHO EM CASCA"
+      ]
+    },
+    {
+      "product": "ARROZ",
+      "level": "VAREJO",
+      "classifications": [
+        "LONGO FINO TIPO 1 BENEFICIADO",
+        "LONGO FINO TIPO 1 PARBOILIZADO"
+      ]
+    },
+    {
+      "product": "AVEIA",
+      "level": "PREÇO RECEBIDO P/ PRODUTOR",
+      "classifications": [
+        "EM CASCA",
+        "EM CASCA BRANCA"
+      ]
+    },
+    {
+      "product": "AZEITE DE BABACU",
+      "level": "PREÇO RECEBIDO P/ PRODUTOR",
+      "classifications": [
+        "NÃO INFORMADO"
+      ]
+    },
+    {
+      "product": "AZEITE DE MACAUBA",
+      "level": "PREÇO RECEBIDO P/ PRODUTOR",
+      "classifications": [
+        "NÃO INFORMADO"
+      ]
+    },
+    {
+      "product": "BANANA",
+      "level": "PREÇO RECEBIDO P/ PRODUTOR",
+      "classifications": [
+        "DA TERRA",
+        "EXTRA PACOVAN",
+        "NANICA",
+        "PACOVAN",
+        "PRATA"
+      ]
+    },
+    {
+      "product": "BANANA",
+      "level": "VAREJO",
+      "classifications": [
+        "NANICA",
+        "PRATA"
+      ]
+    },
+    {
+      "product": "BARU",
+      "level": "PREÇO RECEBIDO P/ PRODUTOR",
+      "classifications": [
+        "FRUTO"
+      ]
+    },
+    {
+      "product": "BATATA",
+      "level": "PREÇO RECEBIDO P/ PRODUTOR",
+      "classifications": [
+        "INGLESA",
+        "INGLESA BRANCA"
+      ]
+    },
+    {
+      "product": "BATATA",
+      "level": "VAREJO",
+      "classifications": [
+        "INGLESA",
+        "NÃO INFORMADO"
+      ]
+    },
+    {
+      "product": "BATATA-DOCE",
+      "level": "PREÇO RECEBIDO P/ PRODUTOR",
+      "classifications": [
+        "AMARELA",
+        "NÃO INFORMADO"
+      ]
+    },
+    {
+      "product": "BOI",
+      "level": "PREÇO RECEBIDO P/ PRODUTOR",
+      "classifications": [
+        "GORDO"
+      ]
+    },
+    {
+      "product": "BORRACHA",
+      "level": "PREÇO RECEBIDO P/ PRODUTOR",
+      "classifications": [
+        "CERNAMBI VIRGEM PRENSADO"
+      ]
+    },
+    {
+      "product": "BORRACHA NATURAL",
+      "level": "PREÇO RECEBIDO P/ PRODUTOR",
+      "classifications": [
+        "DRC 53%",
+        "DRC 60%",
+        "DRC 64%"
+      ]
+    },
+    {
+      "product": "BURITI",
+      "level": "PREÇO RECEBIDO P/ PRODUTOR",
+      "classifications": [
+        "FIBRA",
+        "FRUTO"
+      ]
+    },
+    {
+      "product": "CACAU CULTIVADO",
+      "level": "PREÇO RECEBIDO P/ PRODUTOR",
+      "classifications": [
+        "NÃO INFORMADO"
+      ]
+    },
+    {
+      "product": "CACAU EXTRATIVO",
+      "level": "PREÇO RECEBIDO P/ PRODUTOR",
+      "classifications": [
+        "AMÊNDOA"
+      ]
+    },
+    {
+      "product": "CAFE",
+      "level": "ATACADO",
+      "classifications": [
+        "ARÁBICA TIPO 7",
+        "CONILLON TIPO 7",
+        "MOÍDO E TORRADO"
+      ]
+    },
+    {
+      "product": "CAFE",
+      "level": "PREÇO RECEBIDO P/ PRODUTOR",
+      "classifications": [
+        "ARÁBICA TIPO 6, BEBIDA DURA",
+        "ARÁBICA TIPO 7",
+        "CONILLON",
+        "CONILLON BICA CORRIDA",
+        "CONILLON TIPO 7",
+        "CONILLON TIPO 7/8 - 13% UMID BROCADO"
+      ]
+    },
+    {
+      "product": "CAFE",
+      "level": "VAREJO",
+      "classifications": [
+        "MOÍDO E TORRADO"
+      ]
+    },
+    {
+      "product": "CANA DE ACUCAR",
+      "level": "PREÇO RECEBIDO P/ PRODUTOR",
+      "classifications": [
+        "NÃO INFORMADO"
+      ]
+    },
+    {
+      "product": "CANOLA",
+      "level": "PREÇO RECEBIDO P/ PRODUTOR",
+      "classifications": [
+        "EM GRÃOS"
+      ]
+    },
+    {
+      "product": "CARA",
+      "level": "PREÇO RECEBIDO P/ PRODUTOR",
+      "classifications": [
+        "NÃO INFORMADO",
+        "SÃO TOMÉ"
+      ]
+    },
+    {
+      "product": "CARNE BOVINA",
+      "level": "ATACADO",
+      "classifications": [
+        "DIANTEIRO COM OSSO",
+        "PONTA DE AGULHA",
+        "TRASEIRO COM OSSO",
+        "TRASEIRO SEM OSSO"
+      ]
+    },
+    {
+      "product": "CARNE BOVINA",
+      "level": "VAREJO",
+      "classifications": [
+        "ACÉM",
+        "CHARQUE PA CRAY-O-VAC",
+        "CHARQUE PA MANTA",
+        "COXÃO DURO S/OSSO",
+        "COXÃO MOLE S/OSSO",
+        "JERKED BEEF",
+        "PATINHO S/OSSO"
+      ]
+    },
+    {
+      "product": "CARNE CAPRINA",
+      "level": "PREÇO RECEBIDO P/ PRODUTOR",
+      "classifications": [
+        "CARCAÇA",
+        "DIANTEIRA",
+        "TRASEIRA"
+      ]
+    },
+    {
+      "product": "CARNE DE FRANGO",
+      "level": "ATACADO",
+      "classifications": [
+        "CONGELADO",
+        "SEM MIÚDOS CONGELADA"
+      ]
+    },
+    {
+      "product": "CARNE DE FRANGO",
+      "level": "VAREJO",
+      "classifications": [
+        "CONGELADO",
+        "RESFRIADO"
+      ]
+    },
+    {
+      "product": "CARNE OVINA",
+      "level": "PREÇO RECEBIDO P/ PRODUTOR",
+      "classifications": [
+        "CARCAÇA"
+      ]
+    },
+    {
+      "product": "CARNE SUINA",
+      "level": "ATACADO",
+      "classifications": [
+        "CARCAÇA CONGELADA",
+        "PERNIL COM OSSO CONGELADO"
+      ]
+    },
+    {
+      "product": "CARNE SUINA",
+      "level": "VAREJO",
+      "classifications": [
+        "PERNIL COM OSSO RESFRIADO"
+      ]
+    },
+    {
+      "product": "CAROCO DE ALGODAO",
+      "level": "ATACADO",
+      "classifications": [
+        "NÃO INFORMADO"
+      ]
+    },
+    {
+      "product": "CAROCO DE ALGODAO",
+      "level": "PREÇO RECEBIDO P/ PRODUTOR",
+      "classifications": [
+        "NÃO INFORMADO"
+      ]
+    },
+    {
+      "product": "CASTANHA DE BABACU",
+      "level": "PREÇO RECEBIDO P/ PRODUTOR",
+      "classifications": [
+        "AMÊNDOA"
+      ]
+    },
+    {
+      "product": "CASTANHA DE CAJU",
+      "level": "ATACADO",
+      "classifications": [
+        "BENEFICIADA"
+      ]
+    },
+    {
+      "product": "CASTANHA DE CAJU",
+      "level": "PREÇO RECEBIDO P/ PRODUTOR",
+      "classifications": [
+        "BENEFICIADA",
+        "COMUM",
+        "EM CASCA",
+        "PRECOCE"
+      ]
+    },
+    {
+      "product": "CASTANHA DO BRASIL",
+      "level": "ATACADO",
+      "classifications": [
+        "BENEFICIADA"
+      ]
+    },
+    {
+      "product": "CASTANHA DO BRASIL",
+      "level": "PREÇO RECEBIDO P/ PRODUTOR",
+      "classifications": [
+        "EM CASCA"
+      ]
+    },
+    {
+      "product": "CASULO DE SEDA",
+      "level": "PREÇO RECEBIDO P/ PRODUTOR",
+      "classifications": [
+        "DE PRIMEIRA VERDE"
+      ]
+    },
+    {
+      "product": "CEBOLA",
+      "level": "PREÇO PAGO PELO PRODUTOR",
+      "classifications": [
+        "CEBOLA"
+      ]
+    },
+    {
+      "product": "CEBOLA",
+      "level": "PREÇO RECEBIDO P/ PRODUTOR",
+      "classifications": [
+        "AMARELA",
+        "CLASSE 2, EXTRA AMARELA",
+        "CLASSE 3, EXTRA AMARELA",
+        "NÃO INFORMADO"
+      ]
+    },
+    {
+      "product": "CEVADA",
+      "level": "PREÇO RECEBIDO P/ PRODUTOR",
+      "classifications": [
+        "CERVEJEIRA TIPO 1",
+        "EM GRÃOS"
+      ]
+    },
+    {
+      "product": "COCO",
+      "level": "PREÇO RECEBIDO P/ PRODUTOR",
+      "classifications": [
+        "VERDE"
+      ]
+    },
+    {
+      "product": "COCO DE BABACU",
+      "level": "PREÇO RECEBIDO P/ PRODUTOR",
+      "classifications": [
+        "NÃO INFORMADO"
+      ]
+    },
+    {
+      "product": "ERVA MATE",
+      "level": "PREÇO RECEBIDO P/ PRODUTOR",
+      "classifications": [
+        "IN NATURA"
+      ]
+    },
+    {
+      "product": "EXTRATO DE TOMATE",
+      "level": "VAREJO",
+      "classifications": [
+        "NÃO INFORMADO"
+      ]
+    },
+    {
+      "product": "FARELO DE SOJA",
+      "level": "ATACADO",
+      "classifications": [
+        "NÃO INFORMADO"
+      ]
+    },
+    {
+      "product": "FARINHA DE MANDIOCA",
+      "level": "ATACADO",
+      "classifications": [
+        "CRUA FINA TIPO 1",
+        "FINA TIPO 1 SECA",
+        "FINA TIPO 1 SECA BENEFICIADA",
+        "FINA TIPO 1 SECA BRANCA",
+        "GROSSA AMARELO (A) 1 DÁGUA",
+        "GROSSA(O) D'ÁGUA",
+        "GROSSA(O) TIPO 1 D'ÁGUA",
+        "MÉDIA AMARELO (A) 1 SECA",
+        "MÉDIA BRANCO (A) 1 SECA",
+        "MÉDIA TIPO 1 D'ÁGUA",
+        "MÉDIA TIPO 1 SECA",
+        "MÉDIA TIPO 2 SECA",
+        "TIPO 1 BRANCA",
+        "TORRADA"
+      ]
+    },
+    {
+      "product": "FARINHA DE MANDIOCA",
+      "level": "PREÇO RECEBIDO P/ PRODUTOR",
+      "classifications": [
+        "CRUA FINA",
+        "FINA SECA",
+        "FINA SECA BRANCA",
+        "GROSSA(O) D'ÁGUA",
+        "GROSSA(O) SECA BRANCA",
+        "MÉDIA D'ÁGUA",
+        "MÉDIA SECA",
+        "MÉDIA SECA BRANCA",
+        "TORRADA"
+      ]
+    },
+    {
+      "product": "FARINHA DE MANDIOCA",
+      "level": "VAREJO",
+      "classifications": [
+        "CRUA BRANCA",
+        "CRUA FINA TIPO 1",
+        "D'ÁGUA AMARELA",
+        "FINA TIPO 1 D'ÁGUA E MISTA",
+        "FINA TIPO 1 SECA",
+        "FINA TIPO 1 SECA BRANCA",
+        "FINA TIPO 1, TORRADA",
+        "GROSSA(O) TIPO 1 D'ÁGUA",
+        "MÉDIA TIPO 1 D'ÁGUA",
+        "MÉDIA TIPO 1 SECA",
+        "SECA AMARELA",
+        "TIPO 1 BRANCA",
+        "TIPO 1, TORRADA",
+        "TORRADA BRANCA"
+      ]
+    },
+    {
+      "product": "FARINHA DE TRIGO",
+      "level": "ATACADO",
+      "classifications": [
+        "SEM FERMENTO"
+      ]
+    },
+    {
+      "product": "FARINHA DE TRIGO",
+      "level": "VAREJO",
+      "classifications": [
+        "COM FERMENTO",
+        "NÃO INFORMADO",
+        "SEM FERMENTO"
+      ]
+    },
+    {
+      "product": "FAVA",
+      "level": "PREÇO RECEBIDO P/ PRODUTOR",
+      "classifications": [
+        "ORELHA DE VÓ"
+      ]
+    },
+    {
+      "product": "FECULA DE MANDIOCA",
+      "level": "ATACADO",
+      "classifications": [
+        "TIPO 1"
+      ]
+    },
+    {
+      "product": "FEIJAO",
+      "level": "ATACADO",
+      "classifications": [
+        "CAUPI TIPO 1",
+        "COMUM CORES TIPO 1",
+        "COMUM PRETO TIPO 1"
+      ]
+    },
+    {
+      "product": "FEIJAO",
+      "level": "PREÇO RECEBIDO P/ PRODUTOR",
+      "classifications": [
+        "CAUPI",
+        "COMUM CORES",
+        "COMUM PRETO"
+      ]
+    },
+    {
+      "product": "FEIJAO",
+      "level": "VAREJO",
+      "classifications": [
+        "CAUPI TIPO 1",
+        "COMUM CORES TIPO 1",
+        "COMUM PRETO TIPO 1"
+      ]
+    },
+    {
+      "product": "FLOCOS DE MILHO",
+      "level": "ATACADO",
+      "classifications": [
+        "FLOCÃO",
+        "PRE-COZIDO"
+      ]
+    },
+    {
+      "product": "FLOCOS DE MILHO",
+      "level": "VAREJO",
+      "classifications": [
+        "ENRIQUECIDO",
+        "FLOCÃO",
+        "PRE-COZIDO"
+      ]
+    },
+    {
+      "product": "FRANGO",
+      "level": "PREÇO RECEBIDO P/ PRODUTOR",
+      "classifications": [
+        "VIVO"
+      ]
+    },
+    {
+      "product": "FUBA DE MILHO",
+      "level": "ATACADO",
+      "classifications": [
+        "COMUM AMARELO",
+        "COMUM MIMOSO"
+      ]
+    },
+    {
+      "product": "FUBA DE MILHO",
+      "level": "VAREJO",
+      "classifications": [
+        "COMUM AMARELO",
+        "COMUM MIMOSO"
+      ]
+    },
+    {
+      "product": "GIRASSOL",
+      "level": "PREÇO RECEBIDO P/ PRODUTOR",
+      "classifications": [
+        "NÃO INFORMADO"
+      ]
+    },
+    {
+      "product": "GOIABA",
+      "level": "PREÇO RECEBIDO P/ PRODUTOR",
+      "classifications": [
+        "VERMELHA"
+      ]
+    },
+    {
+      "product": "GUARANA",
+      "level": "PREÇO RECEBIDO P/ PRODUTOR",
+      "classifications": [
+        "TIPO 1",
+        "TIPO 2"
+      ]
+    },
+    {
+      "product": "INHAME",
+      "level": "PREÇO RECEBIDO P/ PRODUTOR",
+      "classifications": [
+        "DA COSTA",
+        "NÃO INFORMADO"
+      ]
+    },
+    {
+      "product": "JUCARA",
+      "level": "PREÇO RECEBIDO P/ PRODUTOR",
+      "classifications": [
+        "FRUTO"
+      ]
+    },
+    {
+      "product": "JUTA",
+      "level": "PREÇO RECEBIDO P/ PRODUTOR",
+      "classifications": [
+        "EMBONECADA TIPO 3",
+        "JUTA/MALVA EM BRUTO"
+      ]
+    },
+    {
+      "product": "LARANJA",
+      "level": "PREÇO RECEBIDO P/ PRODUTOR",
+      "classifications": [
+        "DE MESA LIMA",
+        "DE MESA PERA",
+        "INDÚSTRIA",
+        "INDÚSTRIA PERA"
+      ]
+    },
+    {
+      "product": "LATEX",
+      "level": "PREÇO RECEBIDO P/ PRODUTOR",
+      "classifications": [
+        "NÃO INFORMADO"
+      ]
+    },
+    {
+      "product": "LEITE DE CABRA",
+      "level": "ATACADO",
+      "classifications": [
+        "TIPO C"
+      ]
+    },
+    {
+      "product": "LEITE DE CABRA",
+      "level": "PREÇO RECEBIDO P/ PRODUTOR",
+      "classifications": [
+        "IN NATURA"
+      ]
+    },
+    {
+      "product": "LEITE DE CABRA",
+      "level": "VAREJO",
+      "classifications": [
+        "INTEGRAL"
+      ]
+    },
+    {
+      "product": "LEITE DE VACA",
+      "level": "ATACADO",
+      "classifications": [
+        "EM PÓ INTEGRAL",
+        "LONGA VIDA INTEGRAL",
+        "PASTEURIZADO TIPO C",
+        "TIPO C",
+        "UHT INTEGRAL"
+      ]
+    },
+    {
+      "product": "LEITE DE VACA",
+      "level": "PREÇO RECEBIDO P/ PRODUTOR",
+      "classifications": [
+        "IN NATURA"
+      ]
+    },
+    {
+      "product": "LEITE DE VACA",
+      "level": "VAREJO",
+      "classifications": [
+        "EM PÓ INTEGRAL",
+        "LONGA VIDA INTEGRAL",
+        "UHT INTEGRAL"
+      ]
+    },
+    {
+      "product": "LICURI",
+      "level": "PREÇO RECEBIDO P/ PRODUTOR",
+      "classifications": [
+        "FRUTO"
+      ]
+    },
+    {
+      "product": "MACA",
+      "level": "PREÇO RECEBIDO P/ PRODUTOR",
+      "classifications": [
+        "FUJI",
+        "GALA"
+      ]
+    },
+    {
+      "product": "MACARRAO",
+      "level": "ATACADO",
+      "classifications": [
+        "ESPAGUETE SÊMOLA COM OVOS",
+        "ESPAGUETE SÊMOLA SEM OVOS"
+      ]
+    },
+    {
+      "product": "MACARRAO",
+      "level": "VAREJO",
+      "classifications": [
+        "ESPAGUETE SÊMOLA COM OVOS",
+        "ESPAGUETE SÊMOLA SEM OVOS"
+      ]
+    },
+    {
+      "product": "MACAUBA",
+      "level": "PREÇO RECEBIDO P/ PRODUTOR",
+      "classifications": [
+        "FRUTO"
+      ]
+    },
+    {
+      "product": "MAMAO",
+      "level": "PREÇO RECEBIDO P/ PRODUTOR",
+      "classifications": [
+        "FORMOSA",
+        "NÃO INFORMADO",
+        "PAPAIA"
+      ]
+    },
+    {
+      "product": "MAMONA EM BAGA",
+      "level": "PREÇO RECEBIDO P/ PRODUTOR",
+      "classifications": [
+        "NÃO INFORMADO"
+      ]
+    },
+    {
+      "product": "MANGA",
+      "level": "PREÇO RECEBIDO P/ PRODUTOR",
+      "classifications": [
+        "PALMER",
+        "TOMMY ATKINS"
+      ]
+    },
+    {
+      "product": "MANGABA",
+      "level": "PREÇO RECEBIDO P/ PRODUTOR",
+      "classifications": [
+        "FRUTO"
+      ]
+    },
+    {
+      "product": "MANTEIGA",
+      "level": "VAREJO",
+      "classifications": [
+        "NÃO INFORMADO"
+      ]
+    },
+    {
+      "product": "MARACUJA",
+      "level": "PREÇO RECEBIDO P/ PRODUTOR",
+      "classifications": [
+        "AZEDO",
+        "INDÚSTRIA",
+        "NÃO INFORMADO"
+      ]
+    },
+    {
+      "product": "MEL DE ABELHA",
+      "level": "PREÇO RECEBIDO P/ PRODUTOR",
+      "classifications": [
+        "NÃO INFORMADO"
+      ]
+    },
+    {
+      "product": "MILHO",
+      "level": "ATACADO",
+      "classifications": [
+        "EM GRÃOS"
+      ]
+    },
+    {
+      "product": "MILHO",
+      "level": "PREÇO RECEBIDO P/ PRODUTOR",
+      "classifications": [
+        "DE PIPOCA",
+        "EM GRÃOS"
+      ]
+    },
+    {
+      "product": "MURUMURU",
+      "level": "PREÇO RECEBIDO P/ PRODUTOR",
+      "classifications": [
+        "FRUTO"
+      ]
+    },
+    {
+      "product": "OLEO DE BABACU",
+      "level": "PREÇO RECEBIDO P/ PRODUTOR",
+      "classifications": [
+        "NÃO INFORMADO"
+      ]
+    },
+    {
+      "product": "OLEO DE COPAIBA",
+      "level": "PREÇO RECEBIDO P/ PRODUTOR",
+      "classifications": [
+        "NÃO INFORMADO"
+      ]
+    },
+    {
+      "product": "OLEO DE MURUMURU",
+      "level": "PREÇO RECEBIDO P/ PRODUTOR",
+      "classifications": [
+        "NÃO INFORMADO"
+      ]
+    },
+    {
+      "product": "OLEO DE PEQUI",
+      "level": "PREÇO RECEBIDO P/ PRODUTOR",
+      "classifications": [
+        "NÃO INFORMADO"
+      ]
+    },
+    {
+      "product": "OLEO DE SOJA",
+      "level": "ATACADO",
+      "classifications": [
+        "REFINADO"
+      ]
+    },
+    {
+      "product": "OLEO DE SOJA",
+      "level": "VAREJO",
+      "classifications": [
+        "REFINADO"
+      ]
+    },
+    {
+      "product": "OVOS DE GALINHA",
+      "level": "ATACADO",
+      "classifications": [
+        "BRANCO (A)",
+        "BRANCO EXTRA",
+        "GRANDE BRANCO",
+        "TIPO A BRANCO",
+        "VERMELHO EXTRA",
+        "VERMELHO TIPO GRANDE"
+      ]
+    },
+    {
+      "product": "OVOS DE GALINHA",
+      "level": "PREÇO RECEBIDO P/ PRODUTOR",
+      "classifications": [
+        "GRANDE BRANCO"
+      ]
+    },
+    {
+      "product": "PAO",
+      "level": "VAREJO",
+      "classifications": [
+        "FRANCÊS"
+      ]
+    },
+    {
+      "product": "PEQUI",
+      "level": "PREÇO RECEBIDO P/ PRODUTOR",
+      "classifications": [
+        "COM CASCA"
+      ]
+    },
+    {
+      "product": "PIACAVA",
+      "level": "PREÇO RECEBIDO P/ PRODUTOR",
+      "classifications": [
+        "BENEFICIADA",
+        "NÃO BENEFICIADA"
+      ]
+    },
+    {
+      "product": "PIMENTA DO REINO",
+      "level": "PREÇO RECEBIDO P/ PRODUTOR",
+      "classifications": [
+        "NÃO INFORMADO"
+      ]
+    },
+    {
+      "product": "PIMENTAO",
+      "level": "PREÇO RECEBIDO P/ PRODUTOR",
+      "classifications": [
+        "VERDE"
+      ]
+    },
+    {
+      "product": "PINHAO",
+      "level": "PREÇO RECEBIDO P/ PRODUTOR",
+      "classifications": [
+        "IN NATURA"
+      ]
+    },
+    {
+      "product": "PIRARUCU",
+      "level": "PREÇO RECEBIDO P/ PRODUTOR",
+      "classifications": [
+        "NÃO INFORMADO"
+      ]
+    },
+    {
+      "product": "PO CERIFERO DE CARNAUBA",
+      "level": "PREÇO RECEBIDO P/ PRODUTOR",
+      "classifications": [
+        "A",
+        "B",
+        "TIPO A",
+        "TIPO B"
+      ]
+    },
+    {
+      "product": "POLPA DE ACAI",
+      "level": "VAREJO",
+      "classifications": [
+        "GROSSA(O)"
+      ]
+    },
+    {
+      "product": "POLPA DE BURITI",
+      "level": "PREÇO RECEBIDO P/ PRODUTOR",
+      "classifications": [
+        "NÃO INFORMADO"
+      ]
+    },
+    {
+      "product": "POLVILHO",
+      "level": "ATACADO",
+      "classifications": [
+        "AZEDO",
+        "DOCE"
+      ]
+    },
+    {
+      "product": "POLVILHO",
+      "level": "PREÇO RECEBIDO P/ PRODUTOR",
+      "classifications": [
+        "NÃO INFORMADO"
+      ]
+    },
+    {
+      "product": "POLVILHO",
+      "level": "VAREJO",
+      "classifications": [
+        "DOCE"
+      ]
+    },
+    {
+      "product": "RAIZ DE MANDIOCA",
+      "level": "PREÇO RECEBIDO P/ PRODUTOR",
+      "classifications": [
+        "DE MESA",
+        "INDÚSTRIA",
+        "PARA FARINHA"
+      ]
+    },
+    {
+      "product": "RAIZ DE MANDIOCA",
+      "level": "VAREJO",
+      "classifications": [
+        "DE MESA"
+      ]
+    },
+    {
+      "product": "SAL",
+      "level": "VAREJO",
+      "classifications": [
+        "IODADO",
+        "NÃO INFORMADO"
+      ]
+    },
+    {
+      "product": "SISAL",
+      "level": "PREÇO RECEBIDO P/ PRODUTOR",
+      "classifications": [
+        "EM BRUTO TIPO 1",
+        "EM BRUTO TIPO 2",
+        "EM BRUTO TIPO 3"
+      ]
+    },
+    {
+      "product": "SOJA",
+      "level": "ATACADO",
+      "classifications": [
+        "EM GRÃOS"
+      ]
+    },
+    {
+      "product": "SOJA",
+      "level": "PREÇO RECEBIDO P/ PRODUTOR",
+      "classifications": [
+        "EM GRÃOS"
+      ]
+    },
+    {
+      "product": "SORGO GRANIFERO",
+      "level": "ATACADO",
+      "classifications": [
+        "EM GRÃOS"
+      ]
+    },
+    {
+      "product": "SORGO GRANIFERO",
+      "level": "PREÇO RECEBIDO P/ PRODUTOR",
+      "classifications": [
+        "EM GRÃOS"
+      ]
+    },
+    {
+      "product": "SUCO",
+      "level": "ATACADO",
+      "classifications": [
+        "DE UVA INTEGRAL"
+      ]
+    },
+    {
+      "product": "SUINO",
+      "level": "PREÇO RECEBIDO P/ PRODUTOR",
+      "classifications": [
+        "SISTEMA INDEPENDENTE VIVO",
+        "SISTEMA INTEGRADO VIVO",
+        "VIVO"
+      ]
+    },
+    {
+      "product": "TANGERINA",
+      "level": "PREÇO RECEBIDO P/ PRODUTOR",
+      "classifications": [
+        "MONTENEGRINA",
+        "NÃO INFORMADO",
+        "PONKAN"
+      ]
+    },
+    {
+      "product": "TOMATE",
+      "level": "PREÇO RECEBIDO P/ PRODUTOR",
+      "classifications": [
+        "ITALIANO",
+        "LONGA VIDA",
+        "NÃO INFORMADO"
+      ]
+    },
+    {
+      "product": "TOMATE",
+      "level": "VAREJO",
+      "classifications": [
+        "NÃO INFORMADO"
+      ]
+    },
+    {
+      "product": "TRIGO",
+      "level": "ATACADO",
+      "classifications": [
+        "PÃO, PH 78, TIPO 1"
+      ]
+    },
+    {
+      "product": "TRIGO",
+      "level": "PREÇO RECEBIDO P/ PRODUTOR",
+      "classifications": [
+        "MELHORADOR, PH 78, TIPO 1",
+        "PÃO, PH 75, TIPO 2",
+        "PÃO, PH 78, TIPO 1",
+        "PÃO, PH 80, TIPO 1"
+      ]
+    },
+    {
+      "product": "TRITICALE",
+      "level": "PREÇO RECEBIDO P/ PRODUTOR",
+      "classifications": [
+        "EM GRÃOS"
+      ]
+    },
+    {
+      "product": "UMBU",
+      "level": "PREÇO RECEBIDO P/ PRODUTOR",
+      "classifications": [
+        "FRUTO"
+      ]
+    },
+    {
+      "product": "UVA",
+      "level": "PREÇO RECEBIDO P/ PRODUTOR",
+      "classifications": [
+        "DE MESA ISABEL",
+        "DE MESA ITÁLIA",
+        "DE MESA NIÁGARA",
+        "INDÚSTRIA BORDÔ",
+        "INDÚSTRIA CABERNET SAUVIGNON",
+        "INDÚSTRIA CHARDONNAY",
+        "INDÚSTRIA GAMAY SAINT ROMAIN",
+        "INDÚSTRIA ISABEL",
+        "INDÚSTRIA MOSCATO",
+        "INDÚSTRIA NIÁGARA",
+        "INDÚSTRIA NIÁGARA BRANCA"
+      ]
+    }
+  ],
+  "source": "https://portaldeinformacoes.conab.gov.br/home/preco-agropecuario",
+  "captured_at": "2026-08-19T15:47:05.117481+00:00",
+  "summary": {
+    "products": 106,
+    "product_level_combinations": 145,
+    "product_level_combinations_without_classification": 0,
+    "level_counts": {
+      "ATACADO": 29,
+      "PREÇO PAGO PELO PRODUTOR": 1,
+      "PREÇO RECEBIDO P/ PRODUTOR": 89,
+      "VAREJO": 26
+    }
+  }
+}

@@ -1,0 +1,5 @@
+# Capturas de navegador podem conter cookies, IDs de sessão e telemetria.
+har/*.har
+
+__pycache__/
+*.pyc
