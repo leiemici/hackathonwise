@@ -1,0 +1,427 @@
+{
+  "source_contract": {
+    "endpoint": "https://pentahoportaldeinformacoes.conab.gov.br/pentaho/plugin/cda/api/doQuery",
+    "path": "/home/PROHORT/precoDia.cda"
+  },
+  "products": [
+    {
+      "member": "[Produto].[ABACATE]",
+      "label": "ABACATE"
+    },
+    {
+      "member": "[Produto].[ABACAXI]",
+      "label": "ABACAXI"
+    },
+    {
+      "member": "[Produto].[ABOBORA]",
+      "label": "ABOBORA"
+    },
+    {
+      "member": "[Produto].[ABOBRINHA]",
+      "label": "ABOBRINHA"
+    },
+    {
+      "member": "[Produto].[ALFACE]",
+      "label": "ALFACE"
+    },
+    {
+      "member": "[Produto].[ALHO]",
+      "label": "ALHO"
+    },
+    {
+      "member": "[Produto].[BANANA NANICA]",
+      "label": "BANANA NANICA"
+    },
+    {
+      "member": "[Produto].[BANANA PRATA]",
+      "label": "BANANA PRATA"
+    },
+    {
+      "member": "[Produto].[BATATA]",
+      "label": "BATATA"
+    },
+    {
+      "member": "[Produto].[BATATA DOCE]",
+      "label": "BATATA DOCE"
+    },
+    {
+      "member": "[Produto].[BERINJELA]",
+      "label": "BERINJELA"
+    },
+    {
+      "member": "[Produto].[BETERRABA]",
+      "label": "BETERRABA"
+    },
+    {
+      "member": "[Produto].[BROCOLO]",
+      "label": "BROCOLO"
+    },
+    {
+      "member": "[Produto].[CARA]",
+      "label": "CARA"
+    },
+    {
+      "member": "[Produto].[CEBOLA]",
+      "label": "CEBOLA"
+    },
+    {
+      "member": "[Produto].[CENOURA]",
+      "label": "CENOURA"
+    },
+    {
+      "member": "[Produto].[CHUCHU]",
+      "label": "CHUCHU"
+    },
+    {
+      "member": "[Produto].[COCO VERDE]",
+      "label": "COCO VERDE"
+    },
+    {
+      "member": "[Produto].[COUVE]",
+      "label": "COUVE"
+    },
+    {
+      "member": "[Produto].[COUVE-FLOR]",
+      "label": "COUVE-FLOR"
+    },
+    {
+      "member": "[Produto].[GOIABA]",
+      "label": "GOIABA"
+    },
+    {
+      "member": "[Produto].[INHAME]",
+      "label": "INHAME"
+    },
+    {
+      "member": "[Produto].[JILO]",
+      "label": "JILO"
+    },
+    {
+      "member": "[Produto].[LARANJA PERA]",
+      "label": "LARANJA PERA"
+    },
+    {
+      "member": "[Produto].[LIMAO TAHITI]",
+      "label": "LIMAO TAHITI"
+    },
+    {
+      "member": "[Produto].[MACA]",
+      "label": "MACA"
+    },
+    {
+      "member": "[Produto].[MAMAO FORMOSA]",
+      "label": "MAMAO FORMOSA"
+    },
+    {
+      "member": "[Produto].[MAMAO HAWAY]",
+      "label": "MAMAO HAWAY"
+    },
+    {
+      "member": "[Produto].[MANDIOCA]",
+      "label": "MANDIOCA"
+    },
+    {
+      "member": "[Produto].[MANDIOQUINHA]",
+      "label": "MANDIOQUINHA"
+    },
+    {
+      "member": "[Produto].[MANGA]",
+      "label": "MANGA"
+    },
+    {
+      "member": "[Produto].[MARACUJA AZEDO]",
+      "label": "MARACUJA AZEDO"
+    },
+    {
+      "member": "[Produto].[MELANCIA]",
+      "label": "MELANCIA"
+    },
+    {
+      "member": "[Produto].[MELAO AMARELO]",
+      "label": "MELAO AMARELO"
+    },
+    {
+      "member": "[Produto].[MILHO VERDE]",
+      "label": "MILHO VERDE"
+    },
+    {
+      "member": "[Produto].[MORANGO]",
+      "label": "MORANGO"
+    },
+    {
+      "member": "[Produto].[OVOS]",
+      "label": "OVOS"
+    },
+    {
+      "member": "[Produto].[PEPINO]",
+      "label": "PEPINO"
+    },
+    {
+      "member": "[Produto].[PERA IMPORTADA]",
+      "label": "PERA IMPORTADA"
+    },
+    {
+      "member": "[Produto].[PIMENTAO VERDE]",
+      "label": "PIMENTAO VERDE"
+    },
+    {
+      "member": "[Produto].[QUIABO]",
+      "label": "QUIABO"
+    },
+    {
+      "member": "[Produto].[REPOLHO]",
+      "label": "REPOLHO"
+    },
+    {
+      "member": "[Produto].[TANGERINA]",
+      "label": "TANGERINA"
+    },
+    {
+      "member": "[Produto].[TOMATE]",
+      "label": "TOMATE"
+    },
+    {
+      "member": "[Produto].[UVA ITALIA]",
+      "label": "UVA ITALIA"
+    },
+    {
+      "member": "[Produto].[UVA NIAGARA]",
+      "label": "UVA NIAGARA"
+    },
+    {
+      "member": "[Produto].[UVA RUBI]",
+      "label": "UVA RUBI"
+    },
+    {
+      "member": "[Produto].[VAGEM]",
+      "label": "VAGEM"
+    }
+  ],
+  "ceasas": [
+    {
+      "member": "[Ceasa].[AMA/BA - JUAZEIRO]",
+      "label": "AMA/BA - JUAZEIRO",
+      "latest_observed_date": "18/08/2026"
+    },
+    {
+      "member": "[Ceasa].[CEAGESP - ARACATUBA]",
+      "label": "CEAGESP - ARACATUBA",
+      "latest_observed_date": "17/08/2026"
+    },
+    {
+      "member": "[Ceasa].[CEAGESP - ARARAQUARA]",
+      "label": "CEAGESP - ARARAQUARA",
+      "latest_observed_date": "14/08/2026"
+    },
+    {
+      "member": "[Ceasa].[CEAGESP - BAURU]",
+      "label": "CEAGESP - BAURU",
+      "latest_observed_date": "14/08/2026"
+    },
+    {
+      "member": "[Ceasa].[CEAGESP - FRANCA]",
+      "label": "CEAGESP - FRANCA",
+      "latest_observed_date": "21/07/2026"
+    },
+    {
+      "member": "[Ceasa].[CEAGESP - MARILIA]",
+      "label": "CEAGESP - MARILIA",
+      "latest_observed_date": "19/03/2026"
+    },
+    {
+      "member": "[Ceasa].[CEAGESP - PIRACICABA]",
+      "label": "CEAGESP - PIRACICABA",
+      "latest_observed_date": "17/08/2026"
+    },
+    {
+      "member": "[Ceasa].[CEAGESP - PRES. PRUDENTE]",
+      "label": "CEAGESP - PRES. PRUDENTE",
+      "latest_observed_date": "17/08/2026"
+    },
+    {
+      "member": "[Ceasa].[CEAGESP - RIBEIRAO PRETO]",
+      "label": "CEAGESP - RIBEIRAO PRETO",
+      "latest_observed_date": "19/08/2026"
+    },
+    {
+      "member": "[Ceasa].[CEAGESP - S J DOS CAMPOS]",
+      "label": "CEAGESP - S J DOS CAMPOS",
+      "latest_observed_date": "17/08/2026"
+    },
+    {
+      "member": "[Ceasa].[CEAGESP - SAO JOSE RIO PRETO]",
+      "label": "CEAGESP - SAO JOSE RIO PRETO",
+      "latest_observed_date": "29/05/2026"
+    },
+    {
+      "member": "[Ceasa].[CEAGESP - SAO PAULO]",
+      "label": "CEAGESP - SAO PAULO",
+      "latest_observed_date": "17/08/2026"
+    },
+    {
+      "member": "[Ceasa].[CEAGESP - SOROCABA]",
+      "label": "CEAGESP - SOROCABA",
+      "latest_observed_date": "06/07/2026"
+    },
+    {
+      "member": "[Ceasa].[CEASA/AL - MACEIO]",
+      "label": "CEASA/AL - MACEIO",
+      "latest_observed_date": "18/08/2026"
+    },
+    {
+      "member": "[Ceasa].[CEASA/BA - PAULO AFONSO]",
+      "label": "CEASA/BA - PAULO AFONSO",
+      "latest_observed_date": "02/08/2023"
+    },
+    {
+      "member": "[Ceasa].[CEASA/BA - SALVADOR]",
+      "label": "CEASA/BA - SALVADOR",
+      "latest_observed_date": "17/08/2026"
+    },
+    {
+      "member": "[Ceasa].[CEASA/CE - FORTALEZA]",
+      "label": "CEASA/CE - FORTALEZA",
+      "latest_observed_date": "18/08/2026"
+    },
+    {
+      "member": "[Ceasa].[CEASA/CE - TIANGUA]",
+      "label": "CEASA/CE - TIANGUA",
+      "latest_observed_date": "18/08/2026"
+    },
+    {
+      "member": "[Ceasa].[CEASA/DF - BRASILIA]",
+      "label": "CEASA/DF - BRASILIA",
+      "latest_observed_date": "13/08/2026"
+    },
+    {
+      "member": "[Ceasa].[CEASA/ES - VITORIA]",
+      "label": "CEASA/ES - VITORIA",
+      "latest_observed_date": "18/08/2026"
+    },
+    {
+      "member": "[Ceasa].[CEASA/GO - GOIANIA]",
+      "label": "CEASA/GO - GOIANIA",
+      "latest_observed_date": "19/03/2026"
+    },
+    {
+      "member": "[Ceasa].[CEASA/MA - SAO LUIZ]",
+      "label": "CEASA/MA - SAO LUIZ",
+      "latest_observed_date": "18/08/2026"
+    },
+    {
+      "member": "[Ceasa].[CEASA/MS - CAMPO GRANDE]",
+      "label": "CEASA/MS - CAMPO GRANDE",
+      "latest_observed_date": "18/08/2026"
+    },
+    {
+      "member": "[Ceasa].[CEASA/MT - CUIABA]",
+      "label": "CEASA/MT - CUIABA",
+      "latest_observed_date": "19/08/2026"
+    },
+    {
+      "member": "[Ceasa].[CEASA/PA - BELEM]",
+      "label": "CEASA/PA - BELEM",
+      "latest_observed_date": "12/03/2026"
+    },
+    {
+      "member": "[Ceasa].[CEASA/PB - JOAO PESSOA]",
+      "label": "CEASA/PB - JOAO PESSOA",
+      "latest_observed_date": "17/08/2026"
+    },
+    {
+      "member": "[Ceasa].[CEASA/PB - PATOS]",
+      "label": "CEASA/PB - PATOS",
+      "latest_observed_date": "18/08/2026"
+    },
+    {
+      "member": "[Ceasa].[CEASA/PE - CARUARU]",
+      "label": "CEASA/PE - CARUARU",
+      "latest_observed_date": "17/08/2026"
+    },
+    {
+      "member": "[Ceasa].[CEASA/PE - RECIFE]",
+      "label": "CEASA/PE - RECIFE",
+      "latest_observed_date": "18/08/2026"
+    },
+    {
+      "member": "[Ceasa].[CEASA/PR - CASCAVEL]",
+      "label": "CEASA/PR - CASCAVEL",
+      "latest_observed_date": "17/08/2026"
+    },
+    {
+      "member": "[Ceasa].[CEASA/PR - CURITIBA]",
+      "label": "CEASA/PR - CURITIBA",
+      "latest_observed_date": "18/08/2026"
+    },
+    {
+      "member": "[Ceasa].[CEASA/PR - FOZ DO IGUACU]",
+      "label": "CEASA/PR - FOZ DO IGUACU",
+      "latest_observed_date": "17/08/2026"
+    },
+    {
+      "member": "[Ceasa].[CEASA/PR - MARINGA]",
+      "label": "CEASA/PR - MARINGA",
+      "latest_observed_date": "29/07/2025"
+    },
+    {
+      "member": "[Ceasa].[CEASA/RJ - RIO DE JANEIRO]",
+      "label": "CEASA/RJ - RIO DE JANEIRO",
+      "latest_observed_date": "18/08/2026"
+    },
+    {
+      "member": "[Ceasa].[CEASA/RN - NATAL]",
+      "label": "CEASA/RN - NATAL",
+      "latest_observed_date": "18/08/2026"
+    },
+    {
+      "member": "[Ceasa].[CEASA/RS - CAXIAS DO SUL]",
+      "label": "CEASA/RS - CAXIAS DO SUL",
+      "latest_observed_date": "11/08/2026"
+    },
+    {
+      "member": "[Ceasa].[CEASA/RS - PORTO ALEGRE]",
+      "label": "CEASA/RS - PORTO ALEGRE",
+      "latest_observed_date": "30/07/2026"
+    },
+    {
+      "member": "[Ceasa].[CEASA/SC - FLORIANOPOLIS]",
+      "label": "CEASA/SC - FLORIANOPOLIS",
+      "latest_observed_date": "18/08/2026"
+    },
+    {
+      "member": "[Ceasa].[CEASA/SP - CAMPINAS]",
+      "label": "CEASA/SP - CAMPINAS",
+      "latest_observed_date": "17/08/2026"
+    },
+    {
+      "member": "[Ceasa].[CEASA/TO - PALMAS]",
+      "label": "CEASA/TO - PALMAS",
+      "latest_observed_date": "07/08/2026"
+    },
+    {
+      "member": "[Ceasa].[CEASAMINAS - BARBACENA]",
+      "label": "CEASAMINAS - BARBACENA",
+      "latest_observed_date": "11/08/2026"
+    },
+    {
+      "member": "[Ceasa].[CEASAMINAS - BELO HORIZONTE]",
+      "label": "CEASAMINAS - BELO HORIZONTE",
+      "latest_observed_date": "17/08/2026"
+    },
+    {
+      "member": "[Ceasa].[CEASAMINAS - UBERABA]",
+      "label": "CEASAMINAS - UBERABA",
+      "latest_observed_date": "17/08/2026"
+    }
+  ],
+  "summary": {
+    "products": 48,
+    "ceasas": 43,
+    "ceasas_with_latest_date": 43,
+    "historical_series_observed": {
+      "from": "01/06/2022",
+      "to": "19/08/2026",
+      "rows": 1410
+    }
+  }
+}

@@ -1,19 +1,14 @@
 # Hackathon WISE — mapa de cotações públicas
 
-Documentação técnica, evidências e utilitários para consumir os painéis públicos de preços da Conab e as cotações da Ceagesp.
+Documentação técnica dos contratos HTTP usados pelos painéis públicos de preços da Conab e pela consulta de cotações da Ceagesp.
 
-- [Mapa técnico das APIs](docs/api-map.md)
+- [Índice e comparação das APIs](docs/api-map.md)
+- [Conab — Preço Agropecuário (SIAGRO)](docs/apis/conab-siagro.md)
+- [Conab — Preços Diários no Atacado (PROHORT)](docs/apis/conab-prohort.md)
+- [Ceagesp — Cotações da Capital](docs/apis/ceagesp-cotacoes.md)
 - [Catálogo completo validado no portal da Conab](data/conab-options.json)
-- [Auditoria reproduzível com Playwright](scripts/audit_conab.py)
+- [Catálogo de produtos e centrais PROHORT](data/prohort-options.json)
 
 Os HARs de origem ficam somente no ambiente local porque contêm cookies de sessão e telemetria de terceiros; eles não são publicados no Git.
 
-## Reproduzir a auditoria
-
-```bash
-python -m pip install playwright
-python -m playwright install chromium
-python scripts/audit_conab.py
-```
-
-O script abre o portal público, usa a sessão do iframe Pentaho e enumera os filtros dependentes diretamente pelos mesmos data access IDs usados pela interface.
+Os documentos descrevem somente os contratos de API. Automação de navegador é usada internamente para descoberta e validação, não como interface pública de consumo.

@@ -1,6 +1,6 @@
 """Audita o catálogo público do painel Preço Agropecuário via Playwright.
 
-Uso: python scripts/audit_conab.py
+Uso interno: python tools/internal/audit_conab.py
 Saída: data/conab-options.json
 """
 
@@ -12,7 +12,7 @@ from playwright.sync_api import sync_playwright
 
 
 PORTAL_URL = "https://portaldeinformacoes.conab.gov.br/home/preco-agropecuario"
-OUTPUT = Path(__file__).resolve().parents[1] / "data" / "conab-options.json"
+OUTPUT = Path(__file__).resolve().parents[2] / "data" / "conab-options.json"
 
 
 def main() -> None:
