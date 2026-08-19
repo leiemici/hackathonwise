@@ -1,16 +1,25 @@
 # Qualidade, proveniência e interpretação
 
-## Resposta curta
+## Classificação rápida
 
-Os dados são de fontes governamentais oficiais, mas os endpoints descobertos não equivalem a APIs abertas oficiais com documentação, versionamento e SLA.
+Os dados vêm de fontes institucionais, mas isso não torna toda URL uma API aberta, versionada e com SLA. A superfície e o acesso precisam acompanhar cada valor.
 
-| Fonte | Pública para consulta | API anônima observada | API aberta oficial localizada | Natureza do número |
-|---|---|---|---|---|
-| Conab SIAGRO | Sim | Não; CDA retorna `401` sem sessão | Não | agregado publicado como preço médio |
-| Conab PROHORT/SISPRD | Sim | Não; CDA retorna `401` sem sessão | Não | preço modal por produto, central e dia |
-| Ceagesp `/cotacoes` | Sim | Sim, POST HTML | Não | menor, comum/modal e maior; divulgação institucional baseada na pesquisa de mercado |
+| Fonte | Superfície documentada | Acesso observado | Natureza principal |
+|---|---|---|---|
+| Conab SIAGRO | CDA interno | sessão obrigatória; chamada isolada `401` | agregado publicado como preço médio |
+| Conab PROHORT/SISPRD | CDA interno | sessão obrigatória; chamada isolada `401` | preço modal por produto, central e dia |
+| Ceagesp `/cotacoes` | formulário HTML | POST anônimo `200` | menor, comum/modal e maior |
+| IEA-SP | POST AJAX e ASP.NET stateful | sessão/estado de formulário | preços recebidos/médios e estimativas subjetivas |
+| Agritempo | endpoints internos de mapas/JSON | autorização do portal | clima, estação e produtos agroclimáticos |
+| INMET | endpoints anônimos e internos | varia por família | observação, previsão/modelo e alerta |
+| ANA Hidro Webservice | OpenAPI/OAuth | credencial obrigatória | chuva, nível e vazão |
+| ANA Hidroweb | endpoints internos paginados | autorização observada | catálogos, estações e históricos |
+| CEMADEN PED | Swagger/JWT | credencial obrigatória | PCDs e chuva acumulada |
+| NASA POWER | download científico | Global funcional observado | variáveis científicas em NetCDF |
+| CPTEC Geada | download de GIF | anônimo observado | modelo e temperatura mínima observada |
+| MAPA ZARC / INPE Queimadas | CKAN / arquivos | anônimo observado | zoneamento / focos de incêndio |
 
-“Aberta” nesta tabela significa contrato de API oficialmente oferecido para integração, não apenas uma URL que responde no navegador.
+“Aberta” significa contrato oficialmente oferecido para integração, não apenas uma URL que responde no navegador.
 
 ## Os dados são “certos”?
 
