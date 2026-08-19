@@ -22,7 +22,9 @@ Documentação técnica de APIs, endpoints institucionais e downloads usados par
 
 ## Índices e regras comuns
 
-- [Índice e comparação dos contratos](docs/api-map.md)
+- [Fontes e rotas com possibilidade de uso real](docs/api-map.md#possibilidade-de-uso-real)
+- [Fontes e rotas ineficientes, frágeis ou apenas visuais](docs/api-map.md#ineficientes-frágeis-ou-sem-dado-estruturado-adequado)
+- [Catálogo completo dos contratos](docs/api-map.md#catálogo-completo)
 - [Qualidade, proveniência e interpretação](docs/data-quality.md)
 - [Catálogo completo validado no portal da Conab](data/conab-options.json)
 - [Catálogo de produtos e centrais PROHORT](data/prohort-options.json)

@@ -6,6 +6,10 @@ O NASA POWER fornece dados meteorológicos e energéticos científicos. A evidê
 
 Base observada: `https://power.larc.nasa.gov`.
 
+## Viabilidade de uso
+
+**Status: VIÁVEL EM LOTE.** O download Global em NetCDF é um contrato funcional para processamento assíncrono e cache. A visualização que retornou `500` fica excluída do caminho de dados, e Point/Regional permanecem apenas como possibilidades até uma submissão bem-sucedida comprovar seus contratos finais.
+
 ## Contrato comprovado
 
 ```http

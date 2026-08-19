@@ -4,7 +4,13 @@
 
 A Plataforma de Entrega de Dados do CEMADEN oferece dados de PCDs, incluindo chuva acumulada e séries ambientais por estação.
 
-## Classificação e descoberta
+## Viabilidade de uso
+
+**Status:** `VIÁVEL COM CREDENCIAL`.
+
+É uma das candidatas mais fortes para produção porque possui Swagger e fluxo de autenticação definidos. A pendência é operacional — cadastro/token e medição de limites —, não descoberta de endpoint.
+
+### Classificação e descoberta
 
 - classe: **API documentada com credencial**;
 - Swagger: `https://sws.cemaden.gov.br/PED/api/ui/swagger.json`;

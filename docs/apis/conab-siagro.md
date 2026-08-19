@@ -6,6 +6,12 @@ Séries de preços agropecuários em diferentes níveis de comercialização. O 
 
 Não confundir com o PROHORT: SIAGRO inclui produtos agropecuários amplos e a dimensão `nível de comercialização`; PROHORT compara hortigranjeiros no atacado entre Ceasas.
 
+## Viabilidade de uso
+
+**Status:** `VIÁVEL COM SESSÃO GERENCIADA`.
+
+Há possibilidade real para consultas selecionadas, mas o CDA é interno, requer sessão própria e apresentou cauda de 10,1 s. Use cache, timeout adequado e validação de schema; não trate como API anônima estável.
+
 ## Contrato-base
 
 ```http

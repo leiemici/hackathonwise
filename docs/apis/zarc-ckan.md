@@ -4,6 +4,10 @@
 
 O catálogo de dados do Ministério da Agricultura usa a API CKAN para localizar datasets do Zoneamento Agrícola de Risco Climático (ZARC).
 
+## Viabilidade de uso
+
+**Status: VIÁVEL PARA DESCOBERTA.** `package_search` é uma integração JSON anônima e reutilizável para localizar recursos oficiais. Ela não entrega diretamente o dado agronômico: o uso em produção só começa após selecionar o recurso correto e validar formato, schema, safra, cultura, município e versão.
+
 ## Contrato observado
 
 Base:

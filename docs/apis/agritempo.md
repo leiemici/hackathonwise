@@ -4,7 +4,13 @@
 
 O portal Agritempo, da Embrapa/Cepagri, expôs duas famílias de endpoints no host `https://api.cnptia.embrapa.br`: mapas renderizados e dados JSON de estações. A evidência observada cobre geada, precipitação, temperatura, SPI, evapotranspiração, estiagem, irrigação e outras camadas agroclimáticas.
 
-## Classificação e acesso
+## Viabilidade de uso
+
+**Status:** `CONDICIONADA`.
+
+O desempenho e os formatos permitem uso real, mas a integração de produção permanece bloqueada até comprovar acesso oficial para terceiros, termos, unidade e legenda. Não é uma fonte ineficiente; é uma fonte funcional com barreira de autorização e governança.
+
+### Classificação e acesso
 
 As chamadas funcionais usaram autorização obtida pelo portal. Não foi localizado um contrato público que ofereça esse fluxo para integração de terceiros.
 

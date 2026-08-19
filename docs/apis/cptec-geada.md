@@ -4,6 +4,10 @@
 
 A página `https://www.cptec.inpe.br/geada` serve produtos visuais de geada. Não há API JSON observada: o contrato útil é download direto de GIFs.
 
+## Viabilidade de uso
+
+**Status: NÃO RECOMENDADA PARA AUTOMAÇÃO NUMÉRICA.** Os arquivos responderam rapidamente e continuam úteis para conferência humana, mas entregam apenas imagens, sem leituras estruturadas. OCR ou conversão de cores criaria uma integração frágil; regras quantitativas devem usar temperatura estruturada de INMET, CEMADEN ou outra fonte com unidade e timestamp explícitos.
+
 ## Downloads
 
 ### Prognóstico WRF

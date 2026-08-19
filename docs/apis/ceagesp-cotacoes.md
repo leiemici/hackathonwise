@@ -8,6 +8,12 @@ Cada linha possui produto, classificação, unidade/peso, preço menor, preço c
 
 A [página oficial da Ceagesp](https://ceagesp.gov.br/cotacoes/) informa que os valores representam preços de venda no atacado em transações dos permissionários com estabelecimentos compradores. A pesquisa utiliza quantidades recebidas e preços fornecidos pelos comerciantes participantes. Não representa preço pago ao produtor.
 
+## Viabilidade de uso
+
+**Status:** `VIÁVEL COM CONDIÇÕES`.
+
+O POST anônimo e o tempo observado permitem uso real. A resposta, porém, é HTML e exige parser, calendário de datas disponíveis e validação da tabela; `200` sozinho não representa sucesso de negócio.
+
 ## Contrato HTTP
 
 ```http

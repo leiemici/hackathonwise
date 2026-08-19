@@ -9,6 +9,12 @@ A ANA oferece dados de estações pluviométricas e fluviométricas por duas sup
 
 Quando houver equivalência funcional, prefira o Hidro Webservice documentado.
 
+## Viabilidade de uso
+
+**Status:** `VIÁVEL COM CREDENCIAL` pelo Hidro Webservice; `BAIXA PRIORIDADE` pelo Hidroweb interno.
+
+O contrato OpenAPI/OAuth possui possibilidade real de produção. O Hidroweb interno e o `ArcGIS export` ficam como superfícies auxiliares: são mais frágeis ou menos eficientes que o serviço documentado e o `MapServer query`.
+
 ## Hidro Webservice documentado
 
 - especificação: `https://www.ana.gov.br/hidrowebservice/api-docs`;

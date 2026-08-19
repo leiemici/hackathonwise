@@ -4,7 +4,42 @@
 
 Este repositório documenta contratos HTTP de fontes agropecuárias. Uma interface pública, um endpoint interno, uma API documentada e um download estático são superfícies diferentes; cada integração precisa respeitar a classificação indicada.
 
-## Preços e comercialização
+## Critério de viabilidade
+
+Uma fonte entra em **possibilidade de uso real** quando possui rota reutilizável, dado útil e um modo operacional seguro — anônimo, sessão nova, credencial documentada ou processamento em lote. Responder `200` sozinho não basta.
+
+Uma rota fica em **ineficiente ou frágil** quando é apenas visual, depende fortemente do estado da interface, duplica uma alternativa melhor, falha na combinação observada ou impõe custo incompatível com o fluxo interativo.
+
+## Possibilidade de uso real
+
+| Prioridade | Contrato | Por que é utilizável | Condição para produção |
+|---|---|---|---|
+| Alta | [INMET `apiprevmet3`](apis/inmet.md) | JSON municipal e de avisos; acesso anônimo observado | enviar `User-Agent`, filtrar por geocode e cachear avisos |
+| Alta | [CEMADEN PED](apis/cemaden-ped.md) | Swagger publicado e dados estruturados de PCD/chuva | obter token pelo fluxo oficial |
+| Alta | [ANA Hidro Webservice](apis/ana-hidroweb.md) | OpenAPI/OAuth e domínio hidrológico explícito | credencial e paginação conforme contrato |
+| Alta | [INPE Queimadas](apis/inpe-queimadas.md) | arquivos CSV públicos adequados a ingestão periódica | validar schema, data e checksum |
+| Média | [MAPA/CKAN ZARC](apis/zarc-ckan.md) | descoberta JSON anônima de recursos oficiais | validar o recurso e seu schema antes da ingestão |
+| Média | [NASA POWER Global](apis/nasa-power.md) | NetCDF científico funcional | somente job assíncrono/cache; validar metadados |
+| Média | [Ceagesp `/cotacoes`](apis/ceagesp-cotacoes.md) | POST anônimo e resposta determinística quando há tabela | parser HTML, calendário disponível e validação de negócio |
+| Condicionada | [Conab SIAGRO](apis/conab-siagro.md) e [Conab PROHORT](apis/conab-prohort.md) | contratos CDA e catálogos conhecidos | criar sessão própria; endpoint interno pode mudar |
+| Condicionada | [Agritempo](apis/agritempo.md) | mapas e JSON funcionais com baixa latência | validar acesso oficial, termos, unidade e legenda |
+| Condicionada | [INMET estações/mapas](apis/inmet.md) | observações estruturadas úteis | rotas internas e parâmetros transitórios exigem isolamento |
+
+## Ineficientes, frágeis ou sem dado estruturado adequado
+
+| Fonte/rota | Problema | Alternativa recomendada |
+|---|---|---|
+| [CPTEC Geada](apis/cptec-geada.md) | GIF visual; não oferece valor numérico e OCR seria frágil | INMET/CEMADEN para temperatura; manter GIF só para conferência |
+| [INMET `POST /Previsao_Portal`](apis/inmet.md) | 5.570 municípios e 13,3–14,75 s | `GET /previsao/{geocode}` no fluxo interativo; nacional apenas em batch |
+| [INMET satélite/VIME](apis/inmet.md) | imagens/base64 pesadas, p95 de satélite 6.072 ms | cache assíncrono e consumo apenas visual |
+| [ANA ArcGIS `export`](apis/ana-hidroweb.md) | imagem renderizada, p95 4.462 ms | `MapServer/{layer}/query` ou Hidro Webservice |
+| [ANA Hidroweb interno](apis/ana-hidroweb.md) | superfície autenticada e sem garantia pública | Hidro Webservice documentado/OAuth |
+| [NASA visualização](apis/nasa-power.md) | resposta `500` após 11.891 ms | endpoint científico Global em job de lote |
+| [IEA-SP](apis/iea-sp.md) | HTML stateful, anti-CSRF e `VIEWSTATE`; alto custo de manutenção | usar somente quando não houver fonte estruturada equivalente |
+
+## Catálogo completo
+
+### Preços e comercialização
 
 | Fonte | Contexto | Granularidade | Resposta | Acesso direto sem sessão |
 |---|---|---|---|---|
@@ -15,7 +50,7 @@ Este repositório documenta contratos HTTP de fontes agropecuárias. Uma interfa
 
 Consulte também [Qualidade, proveniência e interpretação](data-quality.md) antes de comparar ou agregar valores entre fontes.
 
-## Clima, hidrologia e risco
+### Clima, hidrologia e risco
 
 | Fonte | Contexto | Resposta principal | Acesso observado | Uso recomendado |
 |---|---|---|---|---|

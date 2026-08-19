@@ -21,6 +21,8 @@ Os dados vêm de fontes institucionais, mas isso não torna toda URL uma API abe
 
 “Aberta” significa contrato oficialmente oferecido para integração, não apenas uma URL que responde no navegador.
 
+A decisão operacional está separada por rota em [possibilidade de uso real](api-map.md#possibilidade-de-uso-real) e [fontes ineficientes, frágeis ou sem dado estruturado adequado](api-map.md#ineficientes-frágeis-ou-sem-dado-estruturado-adequado). Essa triagem considera custo, estabilidade e formato, não apenas a autoridade da instituição.
+
 ## Os dados são “certos”?
 
 Eles são adequados como **referência oficial dentro do recorte e da metodologia de cada fonte**. Não são uma verdade universal do mercado:

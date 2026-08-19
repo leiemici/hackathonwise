@@ -6,6 +6,10 @@ O portal do Instituto de Economia Agrícola de São Paulo expôs três consultas
 
 Base observada: `https://infoiea.agricultura.sp.gov.br`.
 
+## Viabilidade de uso
+
+**Status: BAIXA PRIORIDADE / FRÁGIL.** As consultas funcionaram, mas todas retornam HTML e dependem de token, cookies ou estado ASP.NET. O custo de manutenção é alto em comparação com uma fonte estruturada. Usar somente quando o indicador específico do IEA-SP for requisito do produto e não houver contrato equivalente; cada coleta deve abrir sessão nova e validar campos ocultos, opções e tabela resultante.
+
 ## Contratos observados
 
 | Método e rota | Contexto | Resposta |

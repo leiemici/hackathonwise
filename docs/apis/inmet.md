@@ -4,6 +4,10 @@
 
 O INMET expõe várias superfícies HTTP independentes. A família `apiprevmet3` respondeu anonimamente nas chamadas observadas; mapas, estações, radar, satélite e produtos de modelo usam endpoints internos dos portais e não devem ser apresentados como uma única API pública versionada.
 
+## Viabilidade de uso
+
+**Status: VIÁVEL POR ROTA.** A família `apiprevmet3` é candidata de alta prioridade para previsão municipal, estação próxima e avisos estruturados. Estações e mapas são úteis, mas ficam condicionados por rotas internas e parâmetros transitórios. Previsão nacional, satélite e VIME devem operar somente em lote/cache ou como apoio visual, nunca no caminho interativo. Uma falha ou ineficiência dessas rotas pesadas não invalida os contratos municipais.
+
 ## Previsão e avisos
 
 Base observada: `https://apiprevmet3.inmet.gov.br`.

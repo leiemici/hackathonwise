@@ -6,6 +6,12 @@ Comparação de preços diários de hortigranjeiros no atacado entre centrais de
 
 O catálogo observado contém 48 produtos e 43 centrais. Consulte [o catálogo sanitizado](../../data/prohort-options.json).
 
+## Viabilidade de uso
+
+**Status:** `VIÁVEL COM SESSÃO GERENCIADA`.
+
+O contrato e os catálogos permitem uso real, mas o CDA é interno e responde `401` isoladamente. Produção exige criar uma sessão nova no painel, validar `metadata` em cada resposta e aceitar custo de manutenção se o frontend mudar.
+
 ## Contrato-base
 
 ```http
